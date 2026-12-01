@@ -10,6 +10,9 @@ ignore:
   - vulnerability: GHSA-g3hv-75wg-m249
     include-aliases: true
     reason: 'Unfixable npm transitive vulnerability: minimatch (moderate severity) as of 2026-11-20'
+  - vulnerability: GHSA-c859-jr93-m5j4
+    include-aliases: true
+    reason: 'Unfixable npm transitive vulnerability: minimatch (moderate severity) as of 2026-12-01'
 output:
   - table
   - json
