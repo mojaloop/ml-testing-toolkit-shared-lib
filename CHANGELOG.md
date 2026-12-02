@@ -1,4 +1,11 @@
 # Changelog: [mojaloop/als-consent-oracle](https://github.com/mojaloop/als-consent-oracle)
+### [14.3.6](https://github.com/mojaloop/ml-testing-toolkit-shared-lib/compare/v14.3.5...v14.3.6) (2026-12-02)
+
+
+### Chore
+
+* **deps:** update dependencies, apply security patches and move to Node 26 ([#35](https://github.com/mojaloop/ml-testing-toolkit-shared-lib/issues/35)) ([0aa24f4](https://github.com/mojaloop/ml-testing-toolkit-shared-lib/commit/0aa24f40279e2763ee2fadcfecd0b0a81b333361))
+
 ### [14.3.5](https://github.com/mojaloop/ml-testing-toolkit-shared-lib/compare/v14.3.4...v14.3.5) (2026-09-22)
 
 
